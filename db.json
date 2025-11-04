@@ -1,0 +1,95 @@
+{
+  "products": [
+    {
+      "name": "Gaming Mouse",
+      "price": 1589,
+      "category": "Accessory",
+      "image": "https://www.startech.com.bd/image/cache/catalog/mouse/onikuma/cw902/cw902-500x500.webp",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Gaming Keyboard",
+      "price": 2589,
+      "category": "Accessory",
+      "image": "https://cdn.mos.cms.futurecdn.net/XMDNCcbVWnrYj3zdapKrGb-970-80.jpg.webp"
+    },
+    {
+      "name": "Chair",
+      "price": 4589,
+      "category": "Furniture",
+      "image": "https://www.startech.com.bd/image/cache/catalog/gaming-chair/thermaltake/v-comfort/v-comfort-01-500x500.webp",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "Gaming Mouse",
+      "price": 21354,
+      "category": "Accessories",
+      "image": "https://www.zdnet.com/a/img/2022/03/22/376d7f50-ca13-4993-9312-49cc0d201d74/logitech-mx-master-3-promo.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Roland AX-Edge 49-Key Keytar || SKU: AXEdge",
+      "price": 135000,
+      "category": "Keytar",
+      "image": "https://mislayer.com/public/img/PMU/fg-images-0-1718969208.webp"
+    },
+    {
+      "id": "03b5",
+      "name": "kjfvafds",
+      "price": 654654,
+      "category": "keyboard",
+      "image": "https://www.startech.com.bd/image/cache/catalog/keyboard/mchose/ace-60-500x500.webp"
+    },
+    {
+      "id": "8",
+      "name": "dghwsgtg",
+      "price": 45234,
+      "category": "fgdbgf",
+      "image": "https://www.startech.com.bd/image/cache/catalog/gadget/studio-equipment/casio/sa-81/sa-81-01-500x500.webp"
+    },
+    {
+      "id": "1745",
+      "name": "sdgsergaerg",
+      "price": 45435334,
+      "category": "sdgsfgwegrwe",
+      "image": "https://www.startech.com.bd/image/cache/catalog/gadget/studio-equipment/casio/ct-s400/ct-s400-01-500x500.webp"
+    },
+    {
+      "id": "efa9",
+      "name": "dfgbedasgq",
+      "price": 3454135,
+      "category": "fsdgbhsdfgwse",
+      "image": "https://www.startech.com.bd/image/cache/catalog/gadget/studio-equipment/casio/ct-s300/ct-s300-01-500x500.jpg"
+    },
+    {
+      "name": "afsdf",
+      "price": 54325,
+      "category": "dasf",
+      "image": "https://www.startech.com.bd/image/cache/catalog/gadget/studio-equipment/casio/ct-s200/ct-s200-001-500x500.jpg",
+      "id": "10"
+    },
+    {
+      "id": "dd42",
+      "name": "dfgafdsga",
+      "price": 64654654,
+      "category": "rfgaergwe",
+      "image": "https://www.startech.com.bd/image/cache/catalog/earphone/havit/g1-earphone/havit-g1-500x500.jpg"
+    },
+    {
+      "id": "8ad9",
+      "name": "Redragon Carmen H261",
+      "price": 1699,
+      "category": "Gaming Headphone",
+      "image": "https://www.startech.com.bd/image/cache/catalog/headphone/redragon/carmen-h261/carmen-h261-01-500x500.webp"
+    },
+    {
+      "name": "IBANEZ V105 SJP ",
+      "price": 16000,
+      "category": "Acoustic Guitar",
+      "image": "https://www.guitaroctave.com/wb/wp-content/uploads/2021/11/Yamaha-F310-with-Fishman-EQ-01.webp",
+      "id": "5abb"
+    }
+  ]
+}

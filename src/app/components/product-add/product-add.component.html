@@ -1,0 +1,27 @@
+<div class="card mt-4 p-3 shadow-sm">
+    <h4>Add Product</h4>
+    <form [formGroup]="product" (ngSubmit)="save()">
+        <div class="mb-3">
+            <label>Name::</label> <br>
+            <input type="text" formControlName="name" class="form-control">
+        </div>
+        <div class="mb-3">
+            <label >Price</label><br>
+            <input type="number" formControlName="price" class="form-control">
+        </div>
+        <div class="mb-3">
+            <label >Category</label><br>
+            <input type="text" formControlName="category" class="form-control">
+        </div>
+        <div class="mb-3">
+            <label >Image</label><br>
+            <input type="text" formControlName="image" class="form-control">
+        </div>
+        <div class="mb-3">
+            <label >Image View</label><br>
+            <img [src]="this.product.value.image" height="200px" alt="">
+        </div>
+        <button type="submit" class="btn btn-success">Save</button>
+        
+    </form>
+</div>

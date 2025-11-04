@@ -1,0 +1,73 @@
+<!-- <div >
+    <h1>{{id}}</h1>
+
+     <p>{{product?.name}}</p>
+     <p>{{product?.id}}</p>
+     <p>{{product?.category}}</p>
+     <p>{{product?.price}}</p>
+     <img src="{{product?.image}}" height="200" alt="">
+</div> -->
+<!-- <div class="container mt-5 d-flex justify-content-center">
+  <div class="card shadow-lg" style="width: auto; height: auto;">
+    <img
+      [src]="product?.image"
+      class="card-img-top"
+      alt="{{ product?.name }}"
+      height="auto"
+      style="object-fit: cover;"
+    />
+
+    <div class="card-body text-center">
+      <h5 class="card-title">{{ product?.name }}</h5>
+      <p class="card-text text-muted">Category: {{ product?.category }}</p>
+      <p class="card-text fw-bold">Price: ${{ product?.price }}</p>
+    </div>
+
+    <ul class="list-group list-group-flush text-center">
+      <li class="list-group-item">Product ID: {{ product?.id }}</li>
+      <li class="list-group-item">Category: {{ product?.category }}</li>
+      <li class="list-group-item">Price: {{ product?.price | currency }}</li>
+    </ul>
+
+    <div class="card-body text-center">
+      <a routerLink="/products" class="btn btn-outline-primary btn-sm me-2">Back to Products</a>
+      <a routerLink="/cart" class="btn btn-success btn-sm">Add to Cart</a>
+    </div>
+  </div>
+</div> -->
+
+<div class="container mt-5">
+  <div class="card shadow-lg p-4 d-flex flex-md-row align-items-center">
+    
+    <!-- LEFT: Product Image -->
+    <div class="col-md-5 text-center">
+      <img
+        [src]="product?.image"
+        alt="{{ product?.name }}"
+        class="img-fluid rounded"
+        style="max-height: 300px; object-fit: cover;"
+      />
+    </div>
+
+    <!-- RIGHT: Product Details -->
+    <div class="col-md-7 ps-md-4 mt-4 mt-md-0">
+      <h2 class="mb-3">{{ product?.name }}</h2>
+      <p class="text-muted mb-2"><strong>ID:</strong> {{ product?.id }}</p>
+      <p class="text-muted mb-2"><strong>Category:</strong> {{ product?.category }}</p>
+      <p class="fs-5 fw-semibold mb-4"><strong>Price:</strong> {{ product?.price | currency }}</p>
+
+      <p class="text-secondary">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur
+        eleifend, metus sed viverra fermentum, tortor erat congue magna, at
+        bibendum lorem odio a magna.
+      </p>
+
+      <div class="mt-4">
+        <a routerLink="/products/list" class="btn btn-outline-primary me-3">Back to Products</a>
+        <a routerLink="/cart" class="btn btn-success">Add to Cart</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+

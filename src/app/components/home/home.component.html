@@ -1,0 +1,75 @@
+<body style="margin:0; font-family: 'Poppins', sans-serif; background: linear-gradient(135deg, #00c6ff, #0072ff); color: white;">
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background: rgba(0,0,0,0.2); padding: 15px;">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#" style="font-size: 1.4em;">Angular Multi-Module</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link text-white" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Docs</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Examples</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Contact</a></li>
+        </ul>
+      </div> -->
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section style="text-align: center; padding: 100px 20px; background: rgba(255,255,255,0.05);">
+    <h1 style="font-size: 3em; font-weight: bold;">Building Scalable Angular Apps with Multi-Module Architecture</h1>
+    <p style="font-size: 1.2em; margin-top: 20px; max-width: 700px; margin-left: auto; margin-right: auto;">
+      In large Angular applications, using a <strong>multi-module system</strong> allows developers to organize features, improve reusability, and optimize performance through lazy loading and modular separation.
+    </p>
+    <a href="#learn" class="btn btn-light mt-4" style="color: #0072ff; border-radius: 25px; padding: 10px 25px; font-weight: 600;">Learn More</a>
+  </section>
+
+  <!-- Content Section -->
+  <section id="learn" class="container" style="padding: 80px 20px;">
+    <div class="row text-center">
+      <div class="col-md-4 p-3">
+        <div style="background: rgba(255,255,255,0.15); border-radius: 10px; padding: 30px; height: 100%;">
+          <h3>📦 Feature Modules</h3>
+          <p>Each functional area (e.g., Users, Products, Dashboard) is split into its own module, keeping code organized and maintainable.</p>
+        </div>
+      </div>
+      <div class="col-md-4 p-3">
+        <div style="background: rgba(255,255,255,0.15); border-radius: 10px; padding: 30px; height: 100%;">
+          <h3>⚙️ Core & Shared Modules</h3>
+          <p>The <strong>Core Module</strong> holds singleton services (like authentication), while the <strong>Shared Module</strong> contains reusable components and pipes.</p>
+        </div>
+      </div>
+      <div class="col-md-4 p-3">
+        <div style="background: rgba(255,255,255,0.15); border-radius: 10px; padding: 30px; height: 100%;">
+          <h3>🚀 Lazy Loading</h3>
+          <p>Angular’s lazy loading ensures that modules load only when needed, significantly improving app performance and startup speed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Code Example Section -->
+  <section style="background: rgba(0,0,0,0.2); padding: 60px 20px; text-align: center;">
+    <h2 style="margin-bottom: 20px;">📘 Example Structure</h2>
+    <pre style="text-align: left; background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; display: inline-block; max-width: 600px; color: #e0e0e0;">
+src/
+ ├── app/
+ │    ├── core/
+ │    ├── shared/
+ │    ├── user/
+ │    ├── dashboard/
+ │    └── app.module.ts
+    </pre>
+    <p style="margin-top: 15px;">Each module is self-contained, making the Angular app scalable and easier to test.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer style="text-align: center; background: rgba(0,0,0,0.3); padding: 15px;">
+    <p>© 2025 Angular Multi-Module Learning | Built with ❤️ using Bootstrap & Inline CSS</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
